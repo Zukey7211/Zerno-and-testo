@@ -153,10 +153,11 @@
                         <h2>Забронировать столик</h2>
                         <p>Оставьте контакты — подготовим уютный столик у окна или отложим свежую выпечку к вашему приходу.</p>
                     </div>
-                    <form class="booking-form">
-                        <input type="text" placeholder="Ваше имя" required>
-                        <input type="tel" placeholder="+7 (___) ___-__-__" required>
-                        <select required>
+                    <form action="https://Zukey22.pythonanywhere.com/zerno.lead" method="post" class="booking-form">
+                        <input type="text" name="client_name" placeholder="Ваше имя" required>
+                        <input type="tel" name="client_number" placeholder="+7 (___) ___-__-__" required>
+                        <input type="hidden" name="site_url" value="https://github.io">
+                        <select name="quest" required>
                             <option value="" disabled selected>Количество гостей</option>
                             <option>1 гость</option>
                             <option>2 гостя</option>
